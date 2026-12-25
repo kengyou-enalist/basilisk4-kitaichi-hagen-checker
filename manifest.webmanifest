@@ -1,0 +1,25 @@
+{
+  "name": "期待値＆破幻ライン算出ツール",
+  "short_name": "期待値と破幻ライン",
+  "description": "スマスロ バジリスク～甲賀忍法帖～Ⅳ 期待値＆破幻ライン算出ツール",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#c4261b",
+  "theme_color": "#c4261b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
